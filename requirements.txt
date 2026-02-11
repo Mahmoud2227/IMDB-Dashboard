@@ -1,8 +1,14 @@
 dash
 dash_bootstrap_components
+# dash_html_components
+# dash_bootstrap_templates
 openpyxl
-scikit-learn
+# scikit-learn
 numpy
 pandas
 plotly
 gunicorn
+pdfkit
+selenium
+Pillow
+trino
